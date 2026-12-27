@@ -1,5 +1,17 @@
 # gRNA Analysis for CRISPR-Cas9
 
+## Hemoglobin disorders · Interpreting two clinical trial endpoints
+
+The 2024 exa-cel reports observed 29 of 30 evaluable participants meeting the severe sickle cell disease endpoint and 32 of 35 meeting the beta-thalassemia endpoint. The clinical questions and observation requirements differ, so the rates should be interpreted separately.
+
+[Study walkthrough and reproduction instructions](medical/README.md) · [Data](medical/data/) · [Results](medical/results/tables/)
+
+![Who could be evaluated at publication?](medical/results/figures/denominators.png)
+
+---
+
+## Additional teaching material
+
 ## Reproducibility check for software reports
 
 This standalone example audits **six fictional reports**. It reads documentation flags only. It does not run the original biological analysis or evaluate its predictions.

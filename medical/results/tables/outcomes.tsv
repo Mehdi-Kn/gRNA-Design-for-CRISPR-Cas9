@@ -1,0 +1,3 @@
+condition	infused	evaluable	responders	lower_pub	upper_pub	doi	not_evaluable	observed_rate	lower_bound	upper_bound	exact_lower	exact_upper
+Sickle cell disease	44	30	29	83	100	10.1056/NEJMoa2309676	14	0.9666666667	0.6590909091	0.9772727273	0.8278305444	0.9991564291
+Transfusion-dependent beta-thalassemia	52	35	32	77	98	10.1056/NEJMoa2309673	17	0.9142857143	0.6153846154	0.9423076923	0.7694249813	0.9819623602
