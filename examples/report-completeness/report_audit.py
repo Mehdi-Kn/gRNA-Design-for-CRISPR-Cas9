@@ -22,7 +22,7 @@ def count(rows):
 
 
 def main():
-    with (ROOT / "data/example/reports.csv").open() as stream:
+    with (ROOT / "data/reports.csv").open() as stream:
         stats = count(list(csv.DictReader(stream)))
     for folder in ("tables", "figures"):
         (ROOT / "results" / folder).mkdir(exist_ok=True, parents=True)
